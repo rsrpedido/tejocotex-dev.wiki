@@ -34,7 +34,7 @@ _*restart powershell_
 
 ***
 
-## Updating Shopify theme and github repository
+## Updating/Pushing Shopify theme and github repository changes
 
 * Shopify Theme kit
 
@@ -60,6 +60,23 @@ _*restart powershell_
 
     >`git push -u origin master`
 
+## Downloading/Pulling Updated Shopify theme and github repository
+
+* Shopify Theme kit
+
+1. Download the updated/latest version
+
+      >`cd D:\Shopify-dev\tejocotex-dev`
+
+      >`theme download`
+
+* Github
+
+1. Download the updated/latest version
+
+    >`cd D:\Shopify-dev\tejocotex-dev`
+
+    >`git pull origin master`
 
 ***
 
