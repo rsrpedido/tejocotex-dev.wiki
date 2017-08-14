@@ -52,6 +52,8 @@ _*restart powershell_
 
 1. Add all files and commit
 
+    >`cd D:\Shopify-dev`
+    
     >`git add --all`
 
     >`git commit -m "Add commit message"`
