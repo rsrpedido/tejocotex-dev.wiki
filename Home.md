@@ -35,8 +35,10 @@ _*restart powershell_
 ***
 
 ## Updating Shopify theme and github repository
+
+* Shopify Theme kit
+
 1. Push updates from local
-  * Shopify Theme kit
 
       >`theme upload`
 
@@ -46,15 +48,15 @@ _*restart powershell_
 
       > `theme watch`
 
-  * Github
+* Github
 
-  1. Add all files and commit
+1. Add all files and commit
 
-        >`git add --all`
+  >`git add --all`
 
-        >`git commit -m "Add commit message"`
+  >`git commit -m "Add commit message"`
 
-  2. With a remote repo ready , you just have to push changes
+2. With a remote repo ready , you just have to push changes
       >`git push -u origin master`
 
 
