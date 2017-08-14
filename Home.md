@@ -56,13 +56,9 @@ _*restart powershell_
 
     >`git commit -m "Add commit message"`
 
-2. With a remote repo ready , you just have to push changes
-      >`git push -u origin master`
+2. Push local file changes
 
-
-***
-
-## Updating local files using github
+    >`git push -u origin master`
 
 
 ***
