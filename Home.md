@@ -5,9 +5,15 @@
 
 _*restart powershell_
 
-2. Create configuration
+2. Create local folder
 
-  > `theme configure --password=dccb9348aa5dad1e15ca53909e090b04 --store=tejocotex.myshopify.com --themeid=176911429`
+  >`mkdir tejocotex-dev`
+
+3. Create configuration in the folder you created on step 2.
+
+  >`cd /tejocotex-dev`
+
+  >`theme configure --password=dccb9348aa5dad1e15ca53909e090b04 --store=tejocotex.myshopify.com --themeid=176911429`
 
 3. Download the theme files from the website
 
@@ -42,6 +48,13 @@ _*restart powershell_
 
   * Github
 
+  1. Add all files and commit
+
+        >`git add --all`
+
+        >`git commit -m "Add commit message"`
+
+  2. With a remote repo ready , you just have to push changes
       >`git push -u origin master`
 
 
