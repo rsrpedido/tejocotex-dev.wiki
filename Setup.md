@@ -46,14 +46,16 @@ _*restart powershell_
 
       or to simply synchronize changes from your local, use
 
-      > `theme watch`
+      >`cd D:\Shopify-dev\tejocotex-dev`
+      
+      >`theme watch`
 
 * Github
 
 1. Add all files and commit
 
-    >`cd D:\Shopify-dev`
-    
+    >`cd D:\Shopify-dev\tejocotex-dev`
+
     >`git add --all`
 
     >`git commit -m "Add commit message"`
