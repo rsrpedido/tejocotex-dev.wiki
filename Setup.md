@@ -80,6 +80,6 @@ _*restart powershell_
 
 ***
 
-### references:
+### References:
 - [https://shopify.github.io/themekit/#installation](https://shopify.github.io/themekit/#installation)
 - [https://www.codingforentrepreneurs.com/blog/setup-git-github-repo/](https://www.codingforentrepreneurs.com/blog/setup-git-github-repo/)
