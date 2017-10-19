@@ -13,7 +13,7 @@ _*restart powershell_
 
     >`cd /tejocotex-dev`
 
-    >`theme configure --password=dccb9348aa5dad1e15ca53909e090b04 --store=tejocotex.myshopify.com --themeid=176911429`
+    >`theme configure --password=password --store=url --themeid=themeid`
 
 3. Download the theme files from the website
 
